@@ -72,6 +72,7 @@ pub enum WorkflowTriggerType {
     DocumentAdded = 2,
     DocumentUpdated = 3,
     Scheduled = 4,
+    Manual = 5,
 }
 
 /// The type of action that is executed when a workflow is triggered.

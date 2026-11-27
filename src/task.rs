@@ -128,6 +128,7 @@ pub enum TaskType {
     ReprocessDocument,
     BuildShareLink,
     BulkDelete,
+    ApplyAiSuggestions,
 }
 
 /// The source of a task trigger.
