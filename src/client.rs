@@ -129,7 +129,7 @@ impl PaperlessClient {
 
     /// Create a new Paperless client.
     ///
-    /// Provide a [`reqwest::ClientBuilder`] to customize the HTTP client,
+    /// Provide a [`ClientBuilder`](reqwest::ClientBuilder) to customize the HTTP client,
     /// such as adding custom headers or disabling compression.
     ///
     /// # Arguments
@@ -137,7 +137,7 @@ impl PaperlessClient {
     /// * `base_url` - The base URL of the Paperless API.
     /// * `token` - The authentication token for the Paperless API.
     /// * `headers` - Optional additional headers to include in requests.
-    /// * `client_builder` - [`reqwest::ClientBuilder`] to use for creating the HTTP client.
+    /// * `client_builder` - [`ClientBuilder`](reqwest::ClientBuilder) to use for creating the HTTP client.
     ///
     /// # Errors
     ///
@@ -581,7 +581,7 @@ impl PaperlessClient {
         }
     }
 
-    /// Make a request and return the raw [`reqwest::Response`].
+    /// Make a request and return the raw [`Response`](reqwest::Response).
     pub(crate) fn request_no_body(
         &self,
         method: Method,
@@ -591,7 +591,7 @@ impl PaperlessClient {
         self.request(method, endpoint, None::<&()>, query_params)
     }
 
-    /// Make a request and return the raw [`reqwest::Response`].
+    /// Make a request and return the raw [`Response`](reqwest::Response).
     pub(crate) async fn request(
         &self,
         method: Method,
